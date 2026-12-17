@@ -1,0 +1,5 @@
+const developmentToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJoZWxwZGVzay1kZXYiLCJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwODAiLCJzdWIiOiJkZW1vLXVzZXIiLCJlbWFpbCI6ImRlbW8tdXNlckBoZWxwZGVzay5sb2NhbCIsIm5hbWUiOiJEZW1vIFVzZXIiLCJpYXQiOjE3OTc0NjQyODksIm5iZiI6MTc5NzQ2NDI4OSwiZXhwIjoxODAwMTQyNjg5LCJqdGkiOiJoZWxwZGVzay1kZW1vLXYzIn0.Whs4f4z9y3a-iO1b3WDnPTO_KUQfwWjV4tQi_RlMKSM'
+
+export function getAccessToken() {
+  return import.meta.env.DEV ? developmentToken : null
+}

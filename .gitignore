@@ -1,0 +1,19 @@
+# Build output
+**/bin/
+**/obj/
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and credentials
+**/appsettings.Development.json
+!backend/src/Helpdesk.Api/appsettings.Development.json
+**/secrets.json
+*.user
+*.suo
+
+# Editor and OS files
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
